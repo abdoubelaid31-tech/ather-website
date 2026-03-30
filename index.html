@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>A3JBANI | Luxury</title>
+
+<link rel="stylesheet" href="style.css">
+
+<!-- FONTS -->
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;600&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="navbar">
+<div class="logo">اثر</div>
+</div>
+
+<section class="hero fade">
+<div>
+<h1>athr</h1>
+<p>تفاصيل دقيقة… حضور يترك أثر</p>
+
+<div class="price">
+<span class="old">4500 دج</span>
+<span class="new">3200 دج</span>
+</div>
+
+<div class="offer-box">
+1 قطعة: 3200 دج<br>
+2 قطع: 6000 دج<br>
+3 قطع: 8400 دج
+</div>
+
+<p class="smart-text">
+جيب صحابك،بروفيتو وتقاسمو تكاليف الشحن
+</p>
+
+<button class="cta" onclick="scrollToOrder()">اطلب الآن</button>
+</div>
+
+<img src="bf276c04-b52e-448e-9086-1185ddae5128.webp">
+</section>
+
+<section class="products">
+<div class="grid">
+
+<!-- PRODUCT -->
+<div class="card fade">
+<img src="0c4681f17d6d9d3d2d7b866e3e279cd8.jpg">
+<h3>أسود</h3>
+<span class="oldPrice">4500</span>
+<span class="newPrice">3200 دج</span>
+
+<div class="sizes" data-product="أسود">
+<button class="size-btn">S</button>
+<button class="size-btn">M</button>
+<button class="size-btn">L</button>
+<button class="size-btn">XL</button>
+</div>
+
+<input type="number" id="q1" value="1">
+
+<button onclick="addToCart('أسود','q1')">إضافة</button>
+</div>
+
+<!-- PRODUCT -->
+<div class="card fade">
+<img src="0c4681f17d6d9d3d2d7b866e3e279cd8.jpg">
+<h3>أبيض</h3>
+<span class="oldPrice">7200</span>
+<span class="newPrice">6000 دج</span>
+
+<div class="sizes" data-product="أبيض">
+<button class="size-btn">S</button>
+<button class="size-btn">M</button>
+<button class="size-btn">L</button>
+<button class="size-btn">XL</button>
+</div>
+
+<input type="number" id="q2" value="1">
+
+<button onclick="addToCart('أبيض','q2')">إضافة</button>
+</div>
+
+<!-- PRODUCT -->
+<div class="card fade">
+<img src="4ff5e353f78965a943d3769119d9c01d.jpg">
+<h3>أخضر</h3>
+<span class="oldPrice">10500</span>
+<span class="newPrice">8400 دج</span>
+
+<div class="sizes" data-product="أخضر">
+<button class="size-btn">S</button>
+<button class="size-btn">M</button>
+<button class="size-btn">L</button>
+<button class="size-btn">XL</button>
+</div>
+
+<input type="number" id="q3" value="1">
+
+<button onclick="addToCart('أخضر','q3')">إضافة</button>
+</div>
+
+</div>
+</section>
+
+<div class="cart">
+<h3>السلة</h3>
+<ul id="items"></ul>
+<div class="total" id="total">0 دج</div>
+</div>
+
+<section class="order fade" id="order">
+<h2>إتمام الطلب</h2>
+
+<form onsubmit="order(event)">
+<input placeholder="الاسم واللقب" required>
+<input placeholder="رقم الهاتف" required>
+<input placeholder="الولاية" required>
+<input placeholder="البلدية" required>
+<input placeholder="العنوان الكامل" required>
+
+<select id="delivery">
+<option value="">طريقة التوصيل</option>
+<option value="500">المنزل +500 دج</option>
+<option value="1000">البيت +1000 دج</option>
+</select>
+
+<button>تأكيد الطلب</button>
+</form>
+
+<div id="successMsg"></div>
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
